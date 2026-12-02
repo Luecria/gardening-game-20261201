@@ -1,0 +1,22 @@
+[
+  {
+    "name": "1-morning-garden.jpg",
+    "query": "?shot=mid",
+    "url": "http://localhost:8080/?shot=mid"
+  },
+  {
+    "name": "2-harvest-day.jpg",
+    "query": "?shot=harvest",
+    "url": "http://localhost:8080/?shot=harvest"
+  },
+  {
+    "name": "3-snowberry-winter.jpg",
+    "query": "?shot=winter",
+    "url": "http://localhost:8080/?shot=winter"
+  },
+  {
+    "name": "4-title.jpg",
+    "query": "?shot=start",
+    "url": "http://localhost:8080/?shot=start"
+  }
+]
