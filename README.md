@@ -17,10 +17,20 @@ The screenshot scenes are repeatable: `http://localhost:8080/?shot=mid`, `http:/
 
 ## Entry badges
 
-https://make.fun/badge/best-gardening-game-20261201-2200.svg
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
-https://make.fun/badge/best-gardening-game-20261201-2200/Luecria/gardening-game-20261201/rank.svg
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Luecria/gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
-https://make.fun/badge/best-gardening-game-20261201-2200/Luecria/gardening-game-20261201/reward.svg
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Luecria/gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 Referral: https://make.fun/r/t2m0zqpw
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+Visit http://localhost:8080.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=t2m0zqpw&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
